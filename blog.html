@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - Rotaract Club of ICBT</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-wxMplqA5MNx5jZ4y5sXzP5h1r2VnTAYr7scc69GeB3Al/fUO1UbsRjG8Ce4QynU7t3/1ytqQ2mGh5cqlp+fZ4g=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  <style>
+     :root {
+      --primary-color: #b80860;
+      --accent-color: #f2b009;
+      --dark-bg: #222;
+      --light-bg: #f9f9f9;
+      --text-dark: #333;
+      --text-light: #fff;
+    }
+
+    
+
+    .navbar {
+      background-color: var(--primary-color);
+      font-size: 15px;
+      font-weight: bold;
+      padding-right: 10px;
+     
+     
+    }
+.navbar .navbar-brand img {
+  height: 50px; /* Set desired height */
+  order: 10; /* Push image to right */
+  margin-right: 0px; /* Push image as far right as possible */
+  width: auto;
+}
+
+/* Responsive adjustment */
+@media (max-width: 576px) {
+  .navbar .navbar-brand img {
+    height: 40px;
+  }
+}
+    .navbar-brand, .nav-link ,.nav.a {
+      color: var(--text-light) !important;
+      text-align: center;
+    }
+
+    .nav-link:hover {
+      color:black!important;
+    }
+    
+    .dropdown-menu .dropdown-item {
+  color: var(--text-dark) !important;
+  text-align: center;
+  font-weight: bold; /* if navbar text is bold */
+}
+.dropdown-menu .dropdown-item:hover {
+  color: var(--accent-color) !important;
+}
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .blog-header {
+      padding: 60px 0;
+      text-align: center;
+      background: var(--primary-color);
+      color: #fff;
+    }
+
+    .blog-header h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+
+    .blog-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      background: #fff;
+    }
+
+    .blog-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .blog-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .blog-card-body {
+      padding: 20px;
+    }
+
+    .blog-card-body h5 {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .blog-card-body p {
+      font-size: 0.95rem;
+      margin-bottom: 15px;
+    }
+
+    .read-more-btn {
+      background-color: var(--primary-color);
+      color: #fff;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .read-more-btn:hover {
+      background-color: var(--accent-color);
+      color: #222;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navigation (keep as-is) -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#home"><img src="assets/logo.jpg" alt="Rotaract Logo" style="height: 60px;"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">RacFam</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="racfam.html">Executive Committee</a></li>
+            <li><a class="dropdown-item" href="racfam2.html">Board Of Directors</a></li>
+          </ul>
+        </li>
+         <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">What We Do</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="history.html">History</a></li>
+            <li><a class="dropdown-item" href="about.html">About</a></li>
+            <li><a class="dropdown-item" href="formality.html">Formality</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Avenues</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="clubservice.html">Club Service</a></li>
+            <li><a class="dropdown-item" href="commiunityserv.html">Community Service</a></li>
+            <li><a class="dropdown-item" href="internationalser.html">International Service</a></li>
+            <li><a class="dropdown-item" href="profetionald.html">Professional Development</a></li>
+            <li><a class="dropdown-item" href="pr.html">Public Relations</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="awards.html">Awards</a></li>
+        <li class="nav-item"><a class="nav-link" href="#partners">Partners</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Blog Header -->
+<section class="blog-header">
+  <div class="container">
+    <h1 data-aos="fade-down">Our Projects & Blogs</h1>
+    <p data-aos="fade-up" data-aos-delay="200">Discover the activities, events, and projects of Rotaract Club of ICBT</p>
+  </div>
+</section>
+
+<!-- Blog Section -->
+<section class="container py-5" id="blog">
+  <div class="row g-4">
+
+    <!-- Blog Card Example 1 -->
+    <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+      <div class="blog-card">
+        <img src="assets/project1.jpg" alt="Project 1">
+        <div class="blog-card-body">
+          <h5>Project Name 1</h5>
+          <p>Short description of the project or blog post goes here. Highlight the key points.</p>
+          <a href="#" class="btn read-more-btn">Read More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Blog Card Example 2 -->
+    <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+      <div class="blog-card">
+        <img src="assets/project2.jpg" alt="Project 2">
+        <div class="blog-card-body">
+          <h5>Project Name 2</h5>
+          <p>Short description of the project or blog post goes here. Highlight the key points.</p>
+          <a href="#" class="btn read-more-btn">Read More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Blog Card Example 3 -->
+    <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+      <div class="blog-card">
+        <img src="assets/project3.jpg" alt="Project 3">
+        <div class="blog-card-body">
+          <h5>Project Name 3</h5>
+          <p>Short description of the project or blog post goes here. Highlight the key points.</p>
+          <a href="#" class="btn read-more-btn">Read More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Add more project/blog cards as needed -->
+    
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center py-4" style="background-color: var(--dark-bg); color: #fff;">
+  <p>&copy; 2025 Rotaract Club of ICBT. All Rights Reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true
+  });
+</script>
+
+</body>
+</html>
